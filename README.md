@@ -1,4 +1,4 @@
 # team-project
 Team project - Online Shopping Modules
 
-Modules: Login
+Modules: Login, Catalog
